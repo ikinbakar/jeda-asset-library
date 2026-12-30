@@ -4,7 +4,13 @@
 <label class="search"><i data-i="Search"></i><input type="search" placeholder="Cari nama aset atau kategori…" aria-label="Cari aset" id="query"><kbd>/</kbd></label><a href="https://studio.jedamotion.tech/" class="btn studio"><i data-i="Clapperboard"></i>Buka Studio</a></header>
 <div class="content"><div class="title"><h1>Pustaka aset</h1><span id="count" aria-live="polite"></span><button id="addCode" class="btn blue" disabled>＋ Tambah dari kode</button></div>
 <div id="mobilecats"></div><div class="filters"><div id="environments"></div><label class="sort"><i data-i="ArrowDownWideNarrow"></i><select id="sort" aria-label="Urutkan aset"><option value="default">Pilihan Jeda</option><option value="az">Nama A–Z</option><option value="size">Terkecil</option></select><i data-i="ChevronDown"></i></label></div>
-<div id="grid">Memuat aset…</div></div></main>
+<div id="libraryFilters">
+<select id="origin" aria-label="Sumber aset"><option value="all">Semua sumber</option><option value="jeda">Jeda &amp; lokal</option><option value="mint">Mint · CC0</option></select>
+<select id="weight" aria-label="Ukuran file"><option value="all">Semua ukuran</option><option value="small">Ringan ≤ 1 MB</option><option value="medium">Sedang 1–2,5 MB</option><option value="large">Berat &gt; 2,5 MB</option></select>
+<select id="group" disabled aria-label="Koleksi Mint"><option value="all">Koleksi Mint</option></select></div>
+<p id="mintStatus" role="status">Memuat koleksi Mint…</p>
+<div id="grid">Memuat aset…</div>
+<div id="pages" hidden><button class="btn" id="prev">← Sebelumnya</button><span id="pageNo"></span><button class="btn" id="next">Berikutnya →</button></div></div></main>
 <dialog id="maker" aria-labelledby="makerTitle">
 <div class="top"><h2 id="makerTitle">Tambah dari kode</h2><button class="icon" id="exitMaker" aria-label="Tutup"><i data-i="X"></i></button></div>
 <p class="localnote">Aset disimpan di browser ini. Unduh kode untuk mencadangkan atau memindahkannya.</p>

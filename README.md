@@ -137,3 +137,19 @@ npm install --no-save three@0.188.0 esbuild@0.28.2 quickjs-emscripten-core@0.32.
 node tools/bundle-maker.mjs
 node tools/build.mjs
 ```
+
+## Katalog Mint
+
+Jeda Assets menggabungkan katalog bawaan, aset lokal pengguna, dan indeks dari [mintdotgg/free-3d-models](https://github.com/mintdotgg/free-3d-models). [Lisensi CC0 1.0](https://github.com/mintdotgg/free-3d-models/blob/main/LICENSE) mencakup metadata katalog, gambar pratinjau dan model yang dirujuk. Gambar dimuat dari mint.gg dan GLB dari cdn.mint.gg saat diperlukan. Ketersediaan aset eksternal bergantung pada Mint. File asli tidak disalin massal ke repo Jeda.
+
+Indeks mint.json menyimpan models sebagai baris [slug, kunci CDN, byte, segitiga, koleksi, gaya, kategori Jeda, lokasi]. ID galeri memakai awalan mint- diikuti slug. Untuk ID Studio, aplikasi menghitung SHA-256 dari isi GLB yang diunduh. Unggah GLB itu di Studio sebelum memakai kode. Model Mint ditampilkan sebagai model statis.
+
+Nama asli bisa dicari bersama padanan Indonesia untuk kata umum. Terjemahan dan lokasi adalah perkiraan berdasarkan nama dan kategori. Filter ringan, sedang dan berat memakai ukuran unduhan dengan batas 1 dan 2,5 MB. Performa GPU juga bergantung pada jumlah segitiga dan tekstur.
+
+Untuk memperbarui snapshot, periksa perubahan lisensi dan data upstream, lalu jalankan dari akar repo dengan Python 3 dan Node.js 20+.
+
+```sh
+curl -fL https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog.json -o /tmp/mint-catalog.json
+python3 tools/mint.py /tmp/mint-catalog.json
+node tools/build.mjs
+```

@@ -2,6 +2,33 @@
 
 Asset Jeda Motion Universal
 
+## Galeri web dan Cloudflare Pages
+
+Galeri membaca `catalog.json` dan memakai model dari repo ini. Tidak ada ketergantungan pada repo Studio. Gunakan **Workers & Pages → Create application → Pages → Import an existing Git repository** dan pilih `ikinbakar/jeda-asset-library`.
+
+| Pengaturan | Nilai |
+| --- | --- |
+| Production branch | `main` |
+| Framework preset | None |
+| Build command | `node tools/build.mjs` |
+| Build output directory | `dist` |
+| Root directory | Biarkan kosong |
+| Node.js | 20 atau lebih baru |
+
+Setelah deployment berhasil, cek tautan Pages dan coba `/#aset/rogue`. Pasang `assets.jedamotion.tech` melalui Custom domains proyek Pages saat siap. Bila beralih dari hosting lama, cek target DNS lama sebelum mengganti pengaturan subdomain. Pertahankan DNS domain utama dan Studio.
+
+### Menambah aset
+
+1. Tambahkan file ke direktori kategori yang sesuai. Untuk model, gunakan GLB mandiri dengan tekstur tertanam.
+2. Tambahkan satu entri ke `catalog.json`. Ikuti contoh dari kategori yang sama. Gunakan ID unik berhuruf kecil, data ukuran dalam byte, SHA-256 file, asal, lisensi, dan daftar klip yang benar. Jalankan `node -e "const b=require('fs').readFileSync(process.argv[1]);console.log(b.length,require('crypto').createHash('sha256').update(b).digest('hex'))" vehicles/sedan.glb` untuk memeriksa ukuran dan hash.
+3. Simpan gambar di `thumb/<id>.webp`. Bila ingin membuat gambar secara lokal, instal Python Playwright dan Chromium dengan `python -m pip install playwright` lalu `python -m playwright install chromium`. Jalankan `python tools/thumbnails.py` untuk gambar yang belum ada atau `python tools/thumbnails.py sedan` untuk memperbarui satu gambar. Langkah ini opsional. Galeri menyediakan gambar pengganti jika thumbnail tidak tersedia.
+4. Jalankan `node tools/build.mjs` dari akar repo. Script memeriksa file dan metadata, lalu membuat ulang direktori keluaran `dist/`. Untuk uji lokal, jalankan `python -m http.server 8080 --directory dist` dan buka http://localhost:8080.
+5. Commit file, entri katalog dan thumbnail bersama. Setelah integrasi Git aktif, push ke `main` memicu build Pages. Tombol URL dan kode Three.js memakai versi commit dari `CF_PAGES_COMMIT_SHA`. Untuk kode Studio, unggah GLB yang sama ke perangkat terlebih dahulu.
+
+### Pemeliharaan penampil
+
+`viewer.js` sudah dibundel agar build Pages tidak membutuhkan instalasi paket. Sumbernya di `viewer-source.js`. Untuk membuat ulang setelah mengubah sumber, pasang `three@0.188.0` dan `esbuild@0.28.2` di lingkungan pengembangan, lalu jalankan `npx esbuild viewer-source.js --bundle --minify --format=esm --outfile=viewer.js`. Lisensi Three.js, Lucide dan Plus Jakarta Sans disertakan di root.
+
 ## Aset sehari-hari
 
 [Daftar 32 model baru dan kredit](ASET.md) · [Galeri 20 model untuk diunduh dan dibuka di browser](Jeda-Aset-Sehari-hari.html) · [Kandidat yang masih berupa tautan](REFERENSI.md)

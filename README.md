@@ -2,13 +2,13 @@
 
 Asset Jeda Motion Universal
 
-## Koleksi sains
+## Koleksi sains dan lingkungan
 
-[Indeks untuk Studio dan AI](catalog.json) memuat 14 aset. Cari dengan kata kunci Indonesia atau Inggris, lalu gabungkan `base_url` dengan `path` dari entri pilihan. Untuk serial, ganti segmen `main` dengan SHA commit dan simpan ID serta versi yang sama antar episode.
+[Indeks untuk Studio dan AI](catalog.json) memuat 32 entri. Cari dengan kata kunci Indonesia atau Inggris, lalu gabungkan `base_url` dengan `path` dari entri pilihan. Untuk serial, ganti segmen `main` dengan SHA commit dan simpan ID serta versi yang sama antar episode.
 
 | Pilihan | Kegunaan |
 | --- | --- |
-| [Astronomi](astronomy) | Delapan planet dan Bulan. Setiap GLB mandiri, termasuk tekstur. Saturnus menyertakan cincin. |
+| [Astronomi](astronomy) | Delapan planet, Bulan, Matahari, asteroid, komet dan satelit. Setiap GLB mandiri, termasuk tekstur. Saturnus menyertakan cincin. |
 | [Penampang Bumi](geology/earth-cutaway.glb) | Lihat dari arah (1, 0, 1) menuju pusat. Kerak dipertebal agar terlihat. |
 | [Indonesia](geography) | PNG transparan khusus Indonesia dan JPG relief regional termasuk negara tetangga. Cakupan sama, utara di atas. |
 | [Tekstur](textures) | Gunakan awan sebagai masker pada lapisan luar globe dan Bima Sakti sebagai panorama langit. |
@@ -27,3 +27,35 @@ Pertahankan kredit per aset dari katalog beserta tautan sumber, ketentuan dan ke
 - Globe, penampang dan siluet Indonesia menggunakan [Natural Earth](https://www.naturalearthdata.com/), domain publik.
 - Bulan menggunakan [CGI Moon Kit](https://svs.gsfc.nasa.gov/4720/) dari NASA Goddard Scientific Visualization Studio, Ernie Wright, NASA/GSFC/Arizona State University. Hindari kesan dukungan NASA.
 - Relief menggunakan [NOAA NCEI ETOPO 2022](https://doi.org/10.25921/fd45-gt74), cuplikan permukaan 60 detik busur yang diperkecil, diwarnai dan diberi bayangan.
+
+## Batch 2
+
+![Pratinjau 15 model dari Three.js](batch-2.png)
+
+- [Geologi](geology) memuat gunung api, penampang magma, zona subduksi dan profil Palung Jawa. Profil menggunakan cuplikan NOAA ETOPO 2022 dengan tinggi diperbesar. Model lainnya merupakan ilustrasi skematis.
+- [Alam](nature), [bangunan](buildings), [properti](props) dan [kendaraan](vehicles) berisi model statis bergaya low-poly buatan Jeda. Belum ada lisensi terpisah untuk model asli Jeda.
+- [Tanah berbatu](materials/rock-ground) menggunakan [Rock Ground dari Poly Haven](https://polyhaven.com/a/rock_ground), [CC0](https://polyhaven.com/license). Ketiga JPG diperkecil menjadi 512 × 512. Pasang diff sebagai map sRGB, nor_gl sebagai normalMap dan rough sebagai roughnessMap tanpa konversi sRGB.
+- [RobotExpressive](characters/robot-expressive.glb) karya Tomás Laulhé (Quaternius) dengan modifikasi Don McCurdy, [sumber dan kredit](https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive), [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Jeda menormalkan bobot dan menata ulang mesh tangan. Robot pada pratinjau memakai klip Wave.
+
+## Pose siap sejak frame pertama
+
+Contoh untuk Three.js setelah GLTFLoader memuat robot. Pakai satu mixer per pemeran. Panggil fungsi sebelum render pertama agar pose duduk sudah terlihat. Untuk shot berikutnya, gunakan Wave saat robot berdiri. Klip ini menggerakkan tubuh penuh sehingga perlu pemisahan trek bila robot harus tetap duduk sambil melambai.
+
+```js
+const mixer = new THREE.AnimationMixer(gltf.scene)
+function mulai(nama, poseAkhir = false) {
+  const clip = THREE.AnimationClip.findByName(gltf.animations, nama)
+  if (!clip) throw new Error(nama)
+  mixer.stopAllAction()
+  const action = mixer.clipAction(clip).reset()
+  action.setLoop(THREE.LoopOnce, 1)
+  action.clampWhenFinished = true
+  action.play()
+  mixer.update(poseAkhir ? clip.duration : 0)
+}
+mulai('Sitting', true)
+// Saat cut ke shot berdiri, panggil mulai('Wave')
+// Jalankan mixer.update(deltaDetik) tiap frame.
+```
+
+Katalog mencantumkan 14 nama klip dan ekspresi Angry, Surprised, Sad. Rig ini belum menyediakan gerak bibir untuk dialog. Untuk karakter berbeda, periksa kompatibilitas tulang sebelum memakai ulang klip.

@@ -278,6 +278,397 @@
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
       "changes": "Resized to 1024 px and re-encoded. Illustrative."
+    },
+    {
+      "id": "volcano",
+      "category": "geology",
+      "name": "Gunung berapi",
+      "tags": [
+        "volcano",
+        "lava",
+        "magma",
+        "kawah",
+        "gunung",
+        "api"
+      ],
+      "changes": "Ilustrasi skematis. Kamera dari +Z.",
+      "path": "geology/volcano.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 28608,
+      "sha256": "243e27c7b260c74161af6c01d976410cecf54c3d6717b0ac2bdddac4475df104",
+      "format": "glb"
+    },
+    {
+      "id": "volcano-cutaway",
+      "category": "geology",
+      "name": "Penampang gunung api",
+      "tags": [
+        "volcano",
+        "lava",
+        "magma",
+        "kawah",
+        "gunung",
+        "api"
+      ],
+      "changes": "Ilustrasi skematis. Kamera dari +Z.",
+      "path": "geology/volcano-cutaway.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 46608,
+      "sha256": "f23c85f09f2bc5797ffe77e9c3cf1b6d2836211f7b7a7bcec29153de2e22ad08",
+      "format": "glb"
+    },
+    {
+      "id": "subduction",
+      "category": "geology",
+      "name": "Zona subduksi lempeng",
+      "tags": [
+        "tectonic",
+        "plates",
+        "lempeng",
+        "tektonik",
+        "palung",
+        "laut",
+        "subduksi"
+      ],
+      "changes": "Diagram konseptual, kamera +Z. Panah menunjukkan arah konvergensi.",
+      "path": "geology/subduction.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 17576,
+      "sha256": "3b589ab608c0f005212121a23a19a3518aeb0b436f7bfabb5c3fbb074b1c4595",
+      "format": "glb"
+    },
+    {
+      "id": "java-trench",
+      "category": "geology",
+      "name": "Profil Palung Jawa",
+      "tags": [
+        "trench",
+        "indonesia",
+        "jawa",
+        "sunda",
+        "bathymetry",
+        "laut",
+        "samudra",
+        "hindia"
+      ],
+      "changes": "Sampel NOAA ETOPO 2022 dekat 110° BT, sekitar 12° LS hingga 5° LS. Selatan di kiri dari +Z. Tinggi diperbesar, 100 kolom ilustratif.",
+      "path": "geology/java-trench.glb",
+      "credit": "NOAA National Centers for Environmental Information (2022), ETOPO 2022 15 Arc-Second Global Relief Model, 60s surface subset",
+      "source": "https://doi.org/10.25921/fd45-gt74",
+      "source_terms": "NOAA public data, cite source",
+      "bytes": 124408,
+      "sha256": "c3bb75c764b012dd7b139919ff2b8bbae6a6ac2eca0fda3af446e3ba0f6fba3d",
+      "format": "glb"
+    },
+    {
+      "id": "sun",
+      "category": "astronomy",
+      "name": "Matahari dengan prominensa",
+      "tags": [
+        "sun",
+        "matahari",
+        "bintang",
+        "surya",
+        "plasma"
+      ],
+      "changes": "Ilustrasi prosedural dengan material emisif. Tidak memancarkan cahaya ke benda lain.",
+      "path": "astronomy/sun.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 129792,
+      "sha256": "d0468af69fcf403b6bc700ad9e65e50869ad28fdf8b5362696de119d477db2c6",
+      "format": "glb"
+    },
+    {
+      "id": "asteroid",
+      "category": "astronomy",
+      "name": "Asteroid berbatu",
+      "tags": [
+        "asteroid",
+        "batu",
+        "angkasa",
+        "rock"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "astronomy/asteroid.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 26244,
+      "sha256": "f2599035d9db8ccd05ae79b794f82697b358f4037bdf7bf8e07e8f03b3efd699",
+      "format": "glb"
+    },
+    {
+      "id": "comet",
+      "category": "astronomy",
+      "name": "Komet berekor",
+      "tags": [
+        "komet",
+        "comet",
+        "ekor",
+        "es"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "astronomy/comet.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 55784,
+      "sha256": "b256447fcb14a9d0a520a7c6e795223d5b0edeceeb702bf479693e4c70920eb5",
+      "format": "glb"
+    },
+    {
+      "id": "satellite",
+      "category": "astronomy",
+      "name": "Satelit panel surya",
+      "tags": [
+        "satellite",
+        "satelit",
+        "orbit",
+        "antena",
+        "panel"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "astronomy/satellite.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 41604,
+      "sha256": "3f50f135c0ef7885b081034548b30558ed77a06f24ebd0a0f97a0c5ffc0f1e1d",
+      "format": "glb"
+    },
+    {
+      "id": "pine",
+      "category": "nature",
+      "name": "Pohon pinus",
+      "tags": [
+        "pohon",
+        "pinus",
+        "pine",
+        "tree"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "nature/pine.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 11100,
+      "sha256": "6af2915e4c137f7de2b4fc55e2a298fd334f36494f30ebd331dfe1f7905d75a1",
+      "format": "glb"
+    },
+    {
+      "id": "tree",
+      "category": "nature",
+      "name": "Pohon rindang",
+      "tags": [
+        "tree",
+        "pohon",
+        "daun",
+        "hutan"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "nature/tree.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 84908,
+      "sha256": "2f68aae71e7c2a517c3c75324109ad6a39def03e8464b10a72890894456239bd",
+      "format": "glb"
+    },
+    {
+      "id": "rocks",
+      "category": "nature",
+      "name": "Bebatuan",
+      "tags": [
+        "rocks",
+        "boulder",
+        "batu",
+        "alam"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "nature/rocks.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 14192,
+      "sha256": "f1b63f0b78a268febfd39e3038180a74abe8e69d2952ca05f0d2b56f2101f529",
+      "format": "glb"
+    },
+    {
+      "id": "bench",
+      "category": "props",
+      "name": "Bangku taman",
+      "tags": [
+        "bench",
+        "kursi",
+        "bangku",
+        "taman",
+        "kayu"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "props/bench.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 9172,
+      "sha256": "067fb7f0088b328635b9e0b8a495f6255bdb8f9a49dcdf238d15912a824e17d6",
+      "format": "glb"
+    },
+    {
+      "id": "house",
+      "category": "buildings",
+      "name": "Rumah atap genteng",
+      "tags": [
+        "rumah",
+        "house",
+        "bangunan",
+        "desa"
+      ],
+      "changes": "Model statis, sumbu Y ke atas.",
+      "path": "buildings/house.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 16048,
+      "sha256": "7b5ba3f9df42655e469afe45c8b43c09c4131c57688f7b4cf8f169f73d49319a",
+      "format": "glb"
+    },
+    {
+      "id": "minibus",
+      "category": "vehicles",
+      "name": "Angkot merah",
+      "tags": [
+        "angkot",
+        "minibus",
+        "kendaraan",
+        "mobil",
+        "transportasi"
+      ],
+      "changes": "Model eksterior statis, depan +X. Roda menyatu dengan model.",
+      "path": "vehicles/minibus.glb",
+      "credit": "Jeda Motion",
+      "source": "https://github.com/ikinbakar/jeda-asset-library",
+      "source_terms": "Original Jeda model. No external license specified.",
+      "bytes": 35716,
+      "sha256": "92759c71830a0d40b1b1a40fc5435c32c49bfb4338b0d36ed0fa8521d9c03ef3",
+      "format": "glb"
+    },
+    {
+      "id": "robot-expressive",
+      "category": "characters",
+      "name": "Robot ekspresif beranimasi",
+      "tags": [
+        "robot",
+        "character",
+        "rig",
+        "karakter",
+        "animasi",
+        "jalan",
+        "duduk",
+        "lari",
+        "lompat",
+        "ekspresi"
+      ],
+      "path": "characters/robot-expressive.glb",
+      "credit": "Tomás Laulhé (Quaternius), Don McCurdy",
+      "source": "https://github.com/mrdoob/three.js/tree/dev/examples/models/gltf/RobotExpressive",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Normalized skin weights and moved hand meshes to scene root with identity transforms.",
+      "animations": [
+        "Dance",
+        "Death",
+        "Idle",
+        "Jump",
+        "No",
+        "Punch",
+        "Running",
+        "Sitting",
+        "Standing",
+        "ThumbsUp",
+        "Walking",
+        "WalkJump",
+        "Wave",
+        "Yes"
+      ],
+      "morph_targets": [
+        "Angry",
+        "Surprised",
+        "Sad"
+      ],
+      "bones": 43,
+      "bytes": 463688,
+      "sha256": "bc1030b540e56ba2e66dcb36a1f395e6c980dbc66f94fd883d3472ee97f9fea9",
+      "format": "glb"
+    },
+    {
+      "id": "rock-ground-diff",
+      "category": "materials",
+      "name": "Warna tanah berbatu",
+      "tags": [
+        "rock",
+        "ground",
+        "tanah",
+        "batu",
+        "diff"
+      ],
+      "path": "materials/rock-ground/diff.jpg",
+      "credit": "Poly Haven",
+      "source": "https://polyhaven.com/a/rock_ground",
+      "source_terms": "CC0 1.0 https://polyhaven.com/license",
+      "changes": "Resized to 512 px, JPEG",
+      "color_space": "sRGB",
+      "bytes": 143798,
+      "sha256": "d1d258a30ed94d9264e30df58a9e75824e007e69db2116f383d6c1126a0116a2",
+      "format": "jpg"
+    },
+    {
+      "id": "rock-ground-nor_gl",
+      "category": "materials",
+      "name": "Normal OpenGL tanah berbatu",
+      "tags": [
+        "rock",
+        "ground",
+        "tanah",
+        "batu",
+        "nor_gl"
+      ],
+      "path": "materials/rock-ground/nor_gl.jpg",
+      "credit": "Poly Haven",
+      "source": "https://polyhaven.com/a/rock_ground",
+      "source_terms": "CC0 1.0 https://polyhaven.com/license",
+      "changes": "Resized to 512 px, JPEG",
+      "color_space": "linear data",
+      "bytes": 237313,
+      "sha256": "17e3951487a67d7574cde60f4f0b063214d50d6e4f56e32d73d133bfdec3d8fc",
+      "format": "jpg"
+    },
+    {
+      "id": "rock-ground-rough",
+      "category": "materials",
+      "name": "Kekasaran tanah berbatu",
+      "tags": [
+        "rock",
+        "ground",
+        "tanah",
+        "batu",
+        "rough"
+      ],
+      "path": "materials/rock-ground/rough.jpg",
+      "credit": "Poly Haven",
+      "source": "https://polyhaven.com/a/rock_ground",
+      "source_terms": "CC0 1.0 https://polyhaven.com/license",
+      "changes": "Resized to 512 px, JPEG",
+      "color_space": "linear data",
+      "bytes": 79477,
+      "sha256": "770db214da5c3d14aed026d6fa3195b2bfc534b0c4d39037a3f6fee236c401ac",
+      "format": "jpg"
     }
   ]
 }

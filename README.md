@@ -4,7 +4,7 @@ Asset Jeda Motion Universal
 
 ## Koleksi sains dan lingkungan
 
-[Indeks untuk Studio dan AI](catalog.json) memuat 32 entri. Cari dengan kata kunci Indonesia atau Inggris, lalu gabungkan `base_url` dengan `path` dari entri pilihan. Untuk serial, ganti segmen `main` dengan SHA commit dan simpan ID serta versi yang sama antar episode.
+[Indeks untuk Studio dan AI](catalog.json) memuat 34 entri. Cari dengan kata kunci Indonesia atau Inggris, lalu gabungkan `base_url` dengan `path` dari entri pilihan. Untuk serial, ganti segmen `main` dengan SHA commit dan simpan ID serta versi yang sama antar episode.
 
 | Pilihan | Kegunaan |
 | --- | --- |
@@ -59,3 +59,19 @@ mulai('Sitting', true)
 ```
 
 Katalog mencantumkan 14 nama klip dan ekspresi Angry, Surprised, Sad. Rig ini belum menyediakan gerak bibir untuk dialog. Untuk karakter berbeda, periksa kompatibilitas tulang sebelum memakai ulang klip.
+
+## Karakter manusia siap pakai
+
+![Pratinjau karakter manusia di Three.js](characters/humans.png)
+
+[Rogue](characters/rogue.glb) dan [Mage](characters/mage.glb) berasal dari [KayKit Adventurers 1.0](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0) karya Kay Lousberg, [CC0 1.0](https://github.com/KayKit-Game-Assets/KayKit-Character-Pack-Adventures-1.0/blob/main/LICENSE.txt). Versi Jeda memuat 41 tulang dan 22 klip per karakter. Perlengkapan lepas dihapus, trek disederhanakan dan mesh berkulit dipindah ke akar adegan.
+
+| Kebutuhan | Klip |
+| --- | --- |
+| Sudah duduk saat cut | Sit_Chair_Idle atau Sit_Floor_Idle |
+| Terlihat mulai duduk atau bangun | Sit_Chair_Down atau Sit_Chair_StandUp |
+| Menunggu atau berjalan | Idle atau Walking_A |
+| Interaksi dengan benda | PickUp, Use_Item, Throw |
+| Reaksi gembira | Cheer |
+
+Gunakan AnimationMixer dengan akar gltf.scene dan panggil update(0) sebelum frame pertama. Untuk pose diam berulang gunakan LoopRepeat. Kursi dan benda perlu ditempatkan terpisah. Gerakan tangan tidak otomatis mengikuti objek dan model belum memiliki lip sync.

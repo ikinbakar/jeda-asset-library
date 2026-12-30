@@ -19,7 +19,8 @@
       "credit": "Natural Earth",
       "source": "https://naturalearth.s3.amazonaws.com/50m_raster/NE2_50M_SR_W.zip",
       "source_terms": "Public domain (Natural Earth)",
-      "changes": "Natural Earth II shaded relief, resized. Cartographic colors. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Natural Earth II shaded relief, resized. Cartographic colors. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "jupiter",
@@ -38,7 +39,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "mars",
@@ -57,7 +59,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "mercury",
@@ -75,7 +78,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "moon",
@@ -94,7 +98,8 @@
       "credit": "NASA Goddard Scientific Visualization Studio / Ernie Wright, LRO / LROC, NASA/GSFC/Arizona State University",
       "source": "https://svs.gsfc.nasa.gov/4720/",
       "source_terms": "NASA media guidelines https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "CGI Moon Kit color map, resized from NASA web rendition. No endorsement. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "CGI Moon Kit color map, resized from NASA web rendition. No endorsement. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "neptune",
@@ -112,7 +117,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "saturn",
@@ -132,7 +138,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "uranus",
@@ -150,7 +157,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "venus",
@@ -169,7 +177,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "outdoor"
     },
     {
       "id": "indonesia-relief",
@@ -191,7 +200,8 @@
       "credit": "NOAA National Centers for Environmental Information (2022), ETOPO 2022 15 Arc-Second Global Relief Model, 60s surface subset",
       "source": "https://doi.org/10.25921/fd45-gt74",
       "source_terms": "NOAA public data, cite source",
-      "changes": "94–142 E, 12 S–7 N. North up. Downsampled, colorized and shaded, includes neighboring countries. Not a height map."
+      "changes": "94–142 E, 12 S–7 N. North up. Downsampled, colorized and shaded, includes neighboring countries. Not a height map.",
+      "environment": "both"
     },
     {
       "id": "indonesia",
@@ -212,7 +222,8 @@
       "credit": "Natural Earth",
       "source": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
       "source_terms": "Public domain (Natural Earth)",
-      "changes": "IDN polygon, 94–142 E, 12 S–7 N. North up."
+      "changes": "IDN polygon, 94–142 E, 12 S–7 N. North up.",
+      "environment": "both"
     },
     {
       "id": "earth-cutaway",
@@ -236,7 +247,8 @@
       "credit": "Natural Earth",
       "source": "https://naturalearth.s3.amazonaws.com/50m_raster/NE2_50M_SR_W.zip",
       "source_terms": "Public domain (Natural Earth)",
-      "changes": "Natural Earth II shaded relief, resized. Cartographic colors. Crust exaggerated. View from (+X, 0, +Z). Mapped to Jeda geometry, radius 1, Y up."
+      "changes": "Natural Earth II shaded relief, resized. Cartographic colors. Crust exaggerated. View from (+X, 0, +Z). Mapped to Jeda geometry, radius 1, Y up.",
+      "environment": "both"
     },
     {
       "id": "earth_clouds",
@@ -256,7 +268,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative.",
+      "environment": "outdoor"
     },
     {
       "id": "stars_milky_way",
@@ -277,7 +290,8 @@
       "credit": "Solar System Scope",
       "source": "https://www.solarsystemscope.com/textures/",
       "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
-      "changes": "Resized to 1024 px and re-encoded. Illustrative."
+      "changes": "Resized to 1024 px and re-encoded. Illustrative.",
+      "environment": "outdoor"
     },
     {
       "id": "volcano",
@@ -298,7 +312,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 28608,
       "sha256": "243e27c7b260c74161af6c01d976410cecf54c3d6717b0ac2bdddac4475df104",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "volcano-cutaway",
@@ -319,7 +334,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 46608,
       "sha256": "f23c85f09f2bc5797ffe77e9c3cf1b6d2836211f7b7a7bcec29153de2e22ad08",
-      "format": "glb"
+      "format": "glb",
+      "environment": "both"
     },
     {
       "id": "subduction",
@@ -341,7 +357,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 17576,
       "sha256": "3b589ab608c0f005212121a23a19a3518aeb0b436f7bfabb5c3fbb074b1c4595",
-      "format": "glb"
+      "format": "glb",
+      "environment": "both"
     },
     {
       "id": "java-trench",
@@ -364,7 +381,8 @@
       "source_terms": "NOAA public data, cite source",
       "bytes": 124408,
       "sha256": "c3bb75c764b012dd7b139919ff2b8bbae6a6ac2eca0fda3af446e3ba0f6fba3d",
-      "format": "glb"
+      "format": "glb",
+      "environment": "both"
     },
     {
       "id": "sun",
@@ -384,7 +402,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 129792,
       "sha256": "d0468af69fcf403b6bc700ad9e65e50869ad28fdf8b5362696de119d477db2c6",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "asteroid",
@@ -403,7 +422,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 26244,
       "sha256": "f2599035d9db8ccd05ae79b794f82697b358f4037bdf7bf8e07e8f03b3efd699",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "comet",
@@ -422,7 +442,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 55784,
       "sha256": "b256447fcb14a9d0a520a7c6e795223d5b0edeceeb702bf479693e4c70920eb5",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "satellite",
@@ -442,7 +463,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 41604,
       "sha256": "3f50f135c0ef7885b081034548b30558ed77a06f24ebd0a0f97a0c5ffc0f1e1d",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "pine",
@@ -461,7 +483,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 11100,
       "sha256": "6af2915e4c137f7de2b4fc55e2a298fd334f36494f30ebd331dfe1f7905d75a1",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "tree",
@@ -480,7 +503,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 84908,
       "sha256": "2f68aae71e7c2a517c3c75324109ad6a39def03e8464b10a72890894456239bd",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "rocks",
@@ -499,7 +523,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 14192,
       "sha256": "f1b63f0b78a268febfd39e3038180a74abe8e69d2952ca05f0d2b56f2101f529",
-      "format": "glb"
+      "format": "glb",
+      "environment": "both"
     },
     {
       "id": "bench",
@@ -519,7 +544,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 9172,
       "sha256": "067fb7f0088b328635b9e0b8a495f6255bdb8f9a49dcdf238d15912a824e17d6",
-      "format": "glb"
+      "format": "glb",
+      "environment": "both"
     },
     {
       "id": "house",
@@ -538,7 +564,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 16048,
       "sha256": "7b5ba3f9df42655e469afe45c8b43c09c4131c57688f7b4cf8f169f73d49319a",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "minibus",
@@ -558,7 +585,8 @@
       "source_terms": "Original Jeda model. No external license specified.",
       "bytes": 35716,
       "sha256": "92759c71830a0d40b1b1a40fc5435c32c49bfb4338b0d36ed0fa8521d9c03ef3",
-      "format": "glb"
+      "format": "glb",
+      "environment": "outdoor"
     },
     {
       "id": "robot-expressive",
@@ -605,7 +633,8 @@
       "bones": 43,
       "bytes": 463688,
       "sha256": "bc1030b540e56ba2e66dcb36a1f395e6c980dbc66f94fd883d3472ee97f9fea9",
-      "format": "glb"
+      "format": "glb",
+      "environment": "both"
     },
     {
       "id": "rock-ground-diff",
@@ -626,7 +655,8 @@
       "color_space": "sRGB",
       "bytes": 143798,
       "sha256": "d1d258a30ed94d9264e30df58a9e75824e007e69db2116f383d6c1126a0116a2",
-      "format": "jpg"
+      "format": "jpg",
+      "environment": "outdoor"
     },
     {
       "id": "rock-ground-nor_gl",
@@ -647,7 +677,8 @@
       "color_space": "linear data",
       "bytes": 237313,
       "sha256": "17e3951487a67d7574cde60f4f0b063214d50d6e4f56e32d73d133bfdec3d8fc",
-      "format": "jpg"
+      "format": "jpg",
+      "environment": "outdoor"
     },
     {
       "id": "rock-ground-rough",
@@ -668,7 +699,8 @@
       "color_space": "linear data",
       "bytes": 79477,
       "sha256": "770db214da5c3d14aed026d6fa3195b2bfc534b0c4d39037a3f6fee236c401ac",
-      "format": "jpg"
+      "format": "jpg",
+      "environment": "outdoor"
     },
     {
       "id": "rogue",
@@ -725,7 +757,8 @@
         "Walking_A",
         "Walking_Backwards"
       ],
-      "morph_targets": []
+      "morph_targets": [],
+      "environment": "both"
     },
     {
       "id": "mage",
@@ -782,7 +815,805 @@
         "Walking_A",
         "Walking_Backwards"
       ],
-      "morph_targets": []
+      "morph_targets": [],
+      "environment": "both"
+    },
+    {
+      "id": "sedan",
+      "name": "Sedan",
+      "tags": [
+        "sedan",
+        "mobil",
+        "car"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/sedan.glb",
+      "format": "glb",
+      "bytes": 79656,
+      "sha256": "ab8456a39d4dc57bccaaaca05a24529893eccd81c1c96cc142c421ee73241808",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/main/addons/kaykit_city_builder_bits/Assets/gltf/car_sedan.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB.",
+      "wheel_nodes": [
+        "car_sedan_wheel_front_left",
+        "car_sedan_wheel_front_right",
+        "car_sedan_wheel_rear_left",
+        "car_sedan_wheel_rear_right"
+      ]
+    },
+    {
+      "id": "hatchback",
+      "name": "Hatchback",
+      "tags": [
+        "hatchback",
+        "mobil",
+        "car"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/hatchback.glb",
+      "format": "glb",
+      "bytes": 77908,
+      "sha256": "36a3e40e5136807777e041354c7ccd295c62fa93f943c61383024e200f4aaf3f",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/main/addons/kaykit_city_builder_bits/Assets/gltf/car_hatchback.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB.",
+      "wheel_nodes": [
+        "car_hatchback_wheel_front_left",
+        "car_hatchback_wheel_front_right",
+        "car_hatchback_wheel_rear_left",
+        "car_hatchback_wheel_rear_right"
+      ]
+    },
+    {
+      "id": "station-wagon",
+      "name": "Mobil keluarga station wagon",
+      "tags": [
+        "station",
+        "wagon",
+        "mobil",
+        "keluarga",
+        "car"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/station-wagon.glb",
+      "format": "glb",
+      "bytes": 80532,
+      "sha256": "4e7efcfb37f7061403ab164435290d56da4df0e6eba3c44ca83eec431a3f5ccf",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/main/addons/kaykit_city_builder_bits/Assets/gltf/car_stationwagon.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB.",
+      "wheel_nodes": [
+        "car_stationwagon_wheel_front_left",
+        "car_stationwagon_wheel_front_right",
+        "car_stationwagon_wheel_rear_left",
+        "car_stationwagon_wheel_rear_right"
+      ]
+    },
+    {
+      "id": "taxi",
+      "name": "Taksi",
+      "tags": [
+        "taxi",
+        "taksi",
+        "mobil",
+        "car"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/taxi.glb",
+      "format": "glb",
+      "bytes": 83020,
+      "sha256": "4420a9c75be87a4e7b6bb51a0f1e095a3f56c2d5dda2dfeb262d89c5508bb1b3",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/main/addons/kaykit_city_builder_bits/Assets/gltf/car_taxi.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB.",
+      "wheel_nodes": [
+        "car_taxi_wheel_front_left",
+        "car_taxi_wheel_front_right",
+        "car_taxi_wheel_rear_left",
+        "car_taxi_wheel_rear_right"
+      ]
+    },
+    {
+      "id": "police-car",
+      "name": "Mobil polisi",
+      "tags": [
+        "police",
+        "car",
+        "mobil",
+        "polisi"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/police-car.glb",
+      "format": "glb",
+      "bytes": 86496,
+      "sha256": "70c730d0ceddb992c0eb7b478ef0387affcfd914251a55c91dd6990e33c3d8ae",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-City-Builder-Bits-1.0/tree/main/addons/kaykit_city_builder_bits/Assets/gltf/car_police.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB.",
+      "wheel_nodes": [
+        "car_police_wheel_front_left",
+        "car_police_wheel_front_right",
+        "car_police_wheel_rear_left",
+        "car_police_wheel_rear_right"
+      ]
+    },
+    {
+      "id": "pickup",
+      "name": "Pikap",
+      "tags": [
+        "pickup",
+        "pikap",
+        "mobil",
+        "car"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/pickup.glb",
+      "format": "glb",
+      "bytes": 273012,
+      "sha256": "9d6b2e33af0d37bf42b2e7af850949f4efd0ddbb9a88077812d152d8b4c1c3eb",
+      "credit": "Quaternius",
+      "source": "https://poly.pizza/m/qn4grQgHm8",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB.",
+      "wheel_nodes": [
+        "BackWheels",
+        "FrontWheel_R",
+        "FrontWheel_L"
+      ]
+    },
+    {
+      "id": "ambulance",
+      "name": "Ambulans",
+      "tags": [
+        "ambulance",
+        "ambulans",
+        "mobil",
+        "car"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/ambulance.glb",
+      "format": "glb",
+      "bytes": 126068,
+      "sha256": "d37a479b3e5747fc9fd2a86d5d196d276266037bff3be865876de89e6671b835",
+      "credit": "jeremy",
+      "source": "https://poly.pizza/m/a27WN4TXbwk",
+      "source_terms": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Unmodified GLB.",
+      "wheel_nodes": []
+    },
+    {
+      "id": "motorcycle",
+      "name": "Motor sport",
+      "tags": [
+        "motorcycle",
+        "motor",
+        "sport"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/motorcycle.glb",
+      "format": "glb",
+      "bytes": 109608,
+      "sha256": "a20a32a457e76cec52eb6c65919f3be8dbbe02d9b4a8ec5e789f11a07a4f39fc",
+      "credit": "Poly by Google",
+      "source": "https://poly.pizza/m/dse64pqMKAR",
+      "source_terms": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Unmodified GLB.",
+      "wheel_nodes": []
+    },
+    {
+      "id": "palm-tree",
+      "name": "Pohon palem",
+      "tags": [
+        "palm",
+        "tree",
+        "pohon",
+        "palem"
+      ],
+      "category": "nature",
+      "environment": "outdoor",
+      "path": "nature/palm-tree.glb",
+      "format": "glb",
+      "bytes": 113520,
+      "sha256": "7fc8f20a0d3089aa146381ea261177e225dbc53b396ae58ac7e643c414aba7a8",
+      "credit": "Quaternius",
+      "source": "https://poly.pizza/m/DsrrAYmucG",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Re-encoded embedded texture as PNG."
+    },
+    {
+      "id": "skyscraper",
+      "name": "Gedung tinggi",
+      "tags": [
+        "skyscraper",
+        "gedung",
+        "tinggi"
+      ],
+      "category": "buildings",
+      "environment": "outdoor",
+      "path": "buildings/skyscraper.glb",
+      "format": "glb",
+      "bytes": 88336,
+      "sha256": "e361d6b6724ac0d17810a5fc92725a728eb87ebeb02066ff11809d5ab4202756",
+      "credit": "Kenney",
+      "source": "https://poly.pizza/m/obYD8hWLTZ",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB."
+    },
+    {
+      "id": "two-storey-house",
+      "name": "Rumah dua lantai",
+      "tags": [
+        "two",
+        "storey",
+        "house",
+        "rumah",
+        "dua",
+        "lantai"
+      ],
+      "category": "buildings",
+      "environment": "outdoor",
+      "path": "buildings/two-storey-house.glb",
+      "format": "glb",
+      "bytes": 46944,
+      "sha256": "2862667e387614ab12521be9a07d57341ba0ba2289d35ab881e55f9ca560633f",
+      "credit": "Kenney",
+      "source": "https://poly.pizza/m/htvFgnVP4d",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB."
+    },
+    {
+      "id": "footbridge",
+      "name": "Jembatan kayu",
+      "tags": [
+        "footbridge",
+        "jembatan",
+        "kayu"
+      ],
+      "category": "buildings",
+      "environment": "outdoor",
+      "path": "buildings/footbridge.glb",
+      "format": "glb",
+      "bytes": 26932,
+      "sha256": "2e549f431ac55bb0066a205e5f16b3720d44bdcc242ffd53057cd665245bf276",
+      "credit": "Quaternius",
+      "source": "https://poly.pizza/m/Iw8iXLqVs5",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB."
+    },
+    {
+      "id": "smartphone",
+      "name": "HP ponsel",
+      "tags": [
+        "smartphone",
+        "hp",
+        "ponsel"
+      ],
+      "category": "props",
+      "environment": "both",
+      "path": "props/smartphone.glb",
+      "format": "glb",
+      "bytes": 19104,
+      "sha256": "868e2d7b191defae7b7c8e2908d3cd41d1c7be1a940945737010590e89b35e90",
+      "credit": "smallbigsquare",
+      "source": "https://poly.pizza/m/4DRZmTs3jq",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB."
+    },
+    {
+      "id": "radio",
+      "name": "Radio",
+      "tags": [
+        "radio"
+      ],
+      "category": "props",
+      "environment": "both",
+      "path": "props/radio.glb",
+      "format": "glb",
+      "bytes": 49604,
+      "sha256": "2df48f5b08a00608e6e98a3ad18e1f0049e09ba6c1af0549da82e6f347694629",
+      "credit": "Kenney",
+      "source": "https://poly.pizza/m/ShNRjTDU3i",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB."
+    },
+    {
+      "id": "television",
+      "name": "TV datar",
+      "tags": [
+        "television",
+        "tv",
+        "datar"
+      ],
+      "category": "props",
+      "environment": "indoor",
+      "path": "props/television.glb",
+      "format": "glb",
+      "bytes": 12688,
+      "sha256": "9faacaba2b76f8b5582cd00a567ca5d1703933478c55fa53219fc8043525383c",
+      "credit": "Kenney",
+      "source": "https://poly.pizza/m/9trLeWoBek",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Unmodified GLB."
+    },
+    {
+      "id": "scooter",
+      "name": "Skuter matik",
+      "tags": [
+        "scooter",
+        "skuter",
+        "matik",
+        "motor"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/scooter.glb",
+      "format": "glb",
+      "bytes": 24156,
+      "sha256": "9edb60f3d315407ee110022c7ee3b644080db5d2beb42491da099b2b081c1b61",
+      "credit": "Thomas Saint Pierre (s1pierro)",
+      "source": "https://poly.pizza/m/awXCP7LUcz6",
+      "source_terms": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Unmodified GLB.",
+      "wheel_nodes": []
+    },
+    {
+      "id": "single-bed",
+      "name": "Kasur satu orang",
+      "tags": [
+        "single",
+        "bed",
+        "kasur",
+        "satu",
+        "orang"
+      ],
+      "category": "props",
+      "environment": "indoor",
+      "path": "props/single-bed.glb",
+      "format": "glb",
+      "bytes": 38976,
+      "sha256": "6deb716765451b73f0a22e6f89e5b0aa3c4db09dd05606338401e755d9ec67f5",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/tree/main/addons/kaykit_furniture_bits/Assets/gltf/bed_single_A.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB."
+    },
+    {
+      "id": "cabinet",
+      "name": "Lemari",
+      "tags": [
+        "cabinet",
+        "lemari"
+      ],
+      "category": "props",
+      "environment": "indoor",
+      "path": "props/cabinet.glb",
+      "format": "glb",
+      "bytes": 40220,
+      "sha256": "8444888f66c017c27e56536cbadb718c7e41f1a634ae6469fd1bc36b645ec82e",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/tree/main/addons/kaykit_furniture_bits/Assets/gltf/cabinet_medium.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB."
+    },
+    {
+      "id": "desk-lamp",
+      "name": "Lampu meja",
+      "tags": [
+        "desk",
+        "lamp",
+        "lampu",
+        "meja"
+      ],
+      "category": "props",
+      "environment": "indoor",
+      "path": "props/desk-lamp.glb",
+      "format": "glb",
+      "bytes": 29768,
+      "sha256": "436f885e7c35b1a603565a43086b23aa8423d384595b26dc8eb2d3290cda825f",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/tree/main/addons/kaykit_furniture_bits/Assets/gltf/lamp_table.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB."
+    },
+    {
+      "id": "chair",
+      "name": "Kursi",
+      "tags": [
+        "chair",
+        "kursi"
+      ],
+      "category": "props",
+      "environment": "both",
+      "path": "props/chair.glb",
+      "format": "glb",
+      "bytes": 33448,
+      "sha256": "eca5053bee1a4b5cf1003478f244b7d7acadf722cd8a9200cb4241af26f23cf2",
+      "credit": "Kay Lousberg",
+      "source": "https://github.com/KayKit-Game-Assets/KayKit-Furniture-Bits-1.0/tree/main/addons/kaykit_furniture_bits/Assets/gltf/chair_A.gltf",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Packed glTF, binary and texture into standalone GLB."
+    },
+    {
+      "id": "motorcycle-detail",
+      "name": "Motor detail",
+      "tags": [
+        "motorcycle",
+        "detail",
+        "motor"
+      ],
+      "category": "vehicles",
+      "environment": "outdoor",
+      "path": "vehicles/motorcycle-detail.glb",
+      "format": "glb",
+      "bytes": 1716876,
+      "sha256": "be849d449dc531994b62d1006700dcaf3b9c25aee2a6f0d5a9344e37d67c417a",
+      "credit": "Corentin Fatus",
+      "source": "https://poly.pizza/m/bBbozwADWnS",
+      "source_terms": "CC BY 3.0 https://creativecommons.org/licenses/by/3.0/",
+      "changes": "Welded vertices and removed duplicate data.",
+      "wheel_nodes": []
+    },
+    {
+      "id": "stickman-static",
+      "name": "Stickman statis tanpa rig",
+      "tags": [
+        "stickman",
+        "static",
+        "statis",
+        "tanpa",
+        "rig"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/stickman-static.glb",
+      "format": "glb",
+      "bytes": 746000,
+      "sha256": "7a9c206496501faa00d3aacb2732ee510543dd8ac348d74b8fd6e99f6095c081",
+      "credit": "Polygonal Mind",
+      "source": "https://poly.pizza/m/lRZVqR8wue",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Static model. No rig or animations.",
+      "animations": [],
+      "bones": 0
+    },
+    {
+      "id": "cashier",
+      "name": "Kasir",
+      "tags": [
+        "cashier",
+        "kasir",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/cashier.glb",
+      "format": "glb",
+      "bytes": 468740,
+      "sha256": "6589456a47b33e7ad301b3b5e023c16bc8f3031ee1afb710dbb4fc534a60700c",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/Cashier.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Special",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "food-courier",
+      "name": "Kurir makanan",
+      "tags": [
+        "food",
+        "courier",
+        "kurir",
+        "makanan",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/food-courier.glb",
+      "format": "glb",
+      "bytes": 509644,
+      "sha256": "7d45047b567fa2dcf3f3a87ee8808488dc9068e90380c0f39cda121d567d8864",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/FoodCourier.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Special",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "grandma-shopper",
+      "name": "Nenek belanja",
+      "tags": [
+        "grandma",
+        "shopper",
+        "nenek",
+        "belanja",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/grandma-shopper.glb",
+      "format": "glb",
+      "bytes": 532308,
+      "sha256": "24b967bd6790cb0c19a538e7e88cd447b9a69f68dc42d9573144daf9386baea4",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/GrandmaShopper.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Special",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "office-lady",
+      "name": "Pegawai kantor",
+      "tags": [
+        "office",
+        "lady",
+        "pegawai",
+        "kantor",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/office-lady.glb",
+      "format": "glb",
+      "bytes": 443320,
+      "sha256": "feeb57dd5f5fe6394de46f11c37748e37203d84a02cbec487f45c9e3c4131ff8",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/OfficeLady.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk",
+        "Special"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "schoolkid",
+      "name": "Anak sekolah",
+      "tags": [
+        "schoolkid",
+        "anak",
+        "sekolah",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/schoolkid.glb",
+      "format": "glb",
+      "bytes": 356592,
+      "sha256": "23815a96eaea28a9a221bd606d85079d117dc5babd5786623180f0883570bb07",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/Schoolkid.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Special",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "shoplifter",
+      "name": "Pengutil",
+      "tags": [
+        "shoplifter",
+        "pengutil",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/shoplifter.glb",
+      "format": "glb",
+      "bytes": 573296,
+      "sha256": "f9f246ecb67413f6ee4966950340c0154edd05e48e25f6ca301e87f09a0ac33a",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/Shoplifter.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Special",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "stock-clerk",
+      "name": "Petugas stok",
+      "tags": [
+        "stock",
+        "clerk",
+        "petugas",
+        "stok",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/stock-clerk.glb",
+      "format": "glb",
+      "bytes": 482676,
+      "sha256": "17b4dd65cb981bc5a60974cb1f0680ea9ad844565de6b8ec78db351bbd9cbabd",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/StockClerk.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Death",
+        "Hit",
+        "Idle",
+        "Special",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "store-manager",
+      "name": "Manajer toko",
+      "tags": [
+        "store",
+        "manager",
+        "manajer",
+        "toko",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/store-manager.glb",
+      "format": "glb",
+      "bytes": 461004,
+      "sha256": "b5618ab65017fbba97f9bf1f06a8307aaf18499ab2d99b99405fd5a3d7d3f2f7",
+      "credit": "Gobkit",
+      "source": "https://gobkit.com/freebies/human001/StoreManager.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "Attack",
+        "Special",
+        "Death",
+        "Hit",
+        "Idle",
+        "Run",
+        "Walk"
+      ],
+      "bones": 13
+    },
+    {
+      "id": "co-driver-fiona",
+      "name": "Pendamping pengemudi Fiona",
+      "tags": [
+        "co",
+        "driver",
+        "fiona",
+        "pendamping",
+        "pengemudi",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/co-driver-fiona.glb",
+      "format": "glb",
+      "bytes": 372124,
+      "sha256": "d764c9659d4b70b5c5051cb45d71eaf76da9874c4a06379f67ab8bace3a4e079",
+      "credit": "kayquer",
+      "source": "https://github.com/kayquer/low-poly-characters-rigged-animated/blob/main/models/co_driver_fiona.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "acenar",
+        "andar",
+        "apontar",
+        "comemorar",
+        "correr",
+        "empurrar",
+        "parado",
+        "pular",
+        "sentar",
+        "torcer"
+      ],
+      "bones": 19
+    },
+    {
+      "id": "crowd-mechanic-man-navy-overalls",
+      "name": "Mekanik baju biru",
+      "tags": [
+        "crowd",
+        "mechanic",
+        "man",
+        "navy",
+        "overalls",
+        "mekanik",
+        "baju",
+        "biru",
+        "manusia",
+        "human"
+      ],
+      "category": "characters",
+      "environment": "both",
+      "path": "characters/crowd-mechanic-man-navy-overalls.glb",
+      "format": "glb",
+      "bytes": 244672,
+      "sha256": "b6c391db9867ffae3191e68449ab763b4b35a7c31cd59c2b53c92ff9645fac72",
+      "credit": "kayquer",
+      "source": "https://github.com/kayquer/low-poly-characters-rigged-animated/blob/main/models/crowd_mechanic_man_navy_overalls.glb",
+      "source_terms": "CC0 1.0 https://creativecommons.org/publicdomain/zero/1.0/",
+      "changes": "Moved skinned mesh to scene root and removed optional asset extras.",
+      "animations": [
+        "acenar",
+        "andar",
+        "apontar",
+        "comemorar",
+        "correr",
+        "empurrar",
+        "parado",
+        "pular",
+        "sentar",
+        "torcer"
+      ],
+      "bones": 19
     }
   ]
 }

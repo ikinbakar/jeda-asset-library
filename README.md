@@ -2,9 +2,17 @@
 
 Asset Jeda Motion Universal
 
+## Aset sehari-hari
+
+[Daftar 32 model baru dan kredit](ASET.md) · [Galeri 20 model untuk diunduh dan dibuka di browser](Jeda-Aset-Sehari-hari.html) · [Kandidat yang masih berupa tautan](REFERENSI.md)
+
+Semua entri di [catalog.json](catalog.json) punya kolom `environment`. Gunakan `indoor` dan `both` untuk ruangan, atau `outdoor` dan `both` untuk luar ruangan. Ini saran penempatan utama. Untuk penampang, peta, dan ilustrasi sains, pilih juga kategori sesuai isi adegan.
+
+Setiap GLB baru menyertakan geometri dan materialnya. Gunakan `wheel_nodes` untuk mencari bagian roda yang terpisah. Daftar kosong berarti belum ada roda yang dipetakan. Untuk pemeran, cek `animations` dan `bones` sebelum meminta aksi. Stickman statis belum memiliki rig.
+
 ## Koleksi sains dan lingkungan
 
-[Indeks untuk Studio dan AI](catalog.json) memuat 34 entri. Cari dengan kata kunci Indonesia atau Inggris, lalu gabungkan `base_url` dengan `path` dari entri pilihan. Untuk serial, ganti segmen `main` dengan SHA commit dan simpan ID serta versi yang sama antar episode.
+[Indeks untuk Studio dan AI](catalog.json) memuat 66 entri. Cari dengan kata kunci Indonesia atau Inggris, lalu gabungkan `base_url` dengan `path` dari entri pilihan. Untuk serial, ganti segmen `main` dengan SHA commit dan simpan ID serta versi yang sama antar episode.
 
 | Pilihan | Kegunaan |
 | --- | --- |

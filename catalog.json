@@ -1,0 +1,283 @@
+{
+  "version": 1,
+  "base_url": "https://raw.githubusercontent.com/ikinbakar/jeda-asset-library/main/",
+  "assets": [
+    {
+      "id": "earth",
+      "name": "Bumi globe planet",
+      "tags": [
+        "earth",
+        "bumi",
+        "globe",
+        "planet"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/earth.glb",
+      "format": "glb",
+      "bytes": 157776,
+      "sha256": "141a0ca6a2889c8578449137654fcfbc099e2c8d1960d30248db8903368b9cde",
+      "credit": "Natural Earth",
+      "source": "https://naturalearth.s3.amazonaws.com/50m_raster/NE2_50M_SR_W.zip",
+      "source_terms": "Public domain (Natural Earth)",
+      "changes": "Natural Earth II shaded relief, resized. Cartographic colors. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter planet gas",
+      "tags": [
+        "jupiter",
+        "jupiter",
+        "planet",
+        "gas"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/jupiter.glb",
+      "format": "glb",
+      "bytes": 168204,
+      "sha256": "21d23973b8b797c389e4ad5b1e10828a3b5acbef53638bb3508a68e84d5b2595",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "mars",
+      "name": "Mars planet merah",
+      "tags": [
+        "mars",
+        "mars",
+        "planet",
+        "merah"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/mars.glb",
+      "format": "glb",
+      "bytes": 204120,
+      "sha256": "d4168c270ca53a411db39b8e85cb7d3c4635aab42058bf9361484cdaf9dbc21f",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "mercury",
+      "name": "Merkurius planet",
+      "tags": [
+        "mercury",
+        "merkurius",
+        "planet"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/mercury.glb",
+      "format": "glb",
+      "bytes": 197516,
+      "sha256": "85c79382e752d1725576a2d4a38180c6b64a2e58d98a54bc492a3c14b37cfafd",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "moon",
+      "name": "Bulan satelit lunar",
+      "tags": [
+        "moon",
+        "bulan",
+        "satelit",
+        "lunar"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/moon.glb",
+      "format": "glb",
+      "bytes": 201404,
+      "sha256": "da4b63f33942a5d2e75fee230e25e9b0f61c186a52e2429edeebc14e428b8ba7",
+      "credit": "NASA Goddard Scientific Visualization Studio / Ernie Wright, LRO / LROC, NASA/GSFC/Arizona State University",
+      "source": "https://svs.gsfc.nasa.gov/4720/",
+      "source_terms": "NASA media guidelines https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "CGI Moon Kit color map, resized from NASA web rendition. No endorsement. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "neptune",
+      "name": "Neptunus planet",
+      "tags": [
+        "neptune",
+        "neptunus",
+        "planet"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/neptune.glb",
+      "format": "glb",
+      "bytes": 84912,
+      "sha256": "2dd63100b62b77235a10bf197072b9f9536933aafa4441d51ac4020a5fd3b0eb",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "saturn",
+      "name": "Saturnus cincin planet rings",
+      "tags": [
+        "saturn",
+        "saturnus",
+        "cincin",
+        "planet",
+        "rings"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/saturn.glb",
+      "format": "glb",
+      "bytes": 119716,
+      "sha256": "f23b4dec78d3160c64fc558c73073db8d7918edc5a710ad51c6a6df2e955624e",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "uranus",
+      "name": "Uranus planet",
+      "tags": [
+        "uranus",
+        "uranus",
+        "planet"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/uranus.glb",
+      "format": "glb",
+      "bytes": 73548,
+      "sha256": "1466eec7b61d51c39b28c690acf7769ade520986567f2a79c64e897381823112",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "venus",
+      "name": "Venus atmosfer planet",
+      "tags": [
+        "venus",
+        "venus",
+        "atmosfer",
+        "planet"
+      ],
+      "category": "astronomy",
+      "path": "astronomy/venus.glb",
+      "format": "glb",
+      "bytes": 107196,
+      "sha256": "eea718a1e13762faca5d68fc2eb386b62dfb5457b63b048e3c6c2e595be028e4",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative. Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "indonesia-relief",
+      "name": "Relief Indonesia topografi batimetri palung bathymetry",
+      "tags": [
+        "indonesia-relief",
+        "relief",
+        "indonesia",
+        "topografi",
+        "batimetri",
+        "palung",
+        "bathymetry"
+      ],
+      "category": "geography",
+      "path": "geography/indonesia-relief.jpg",
+      "format": "jpg",
+      "bytes": 186736,
+      "sha256": "26f390c4515b91070bbe670723413a903f88efb450e71451002f16a722f325f4",
+      "credit": "NOAA National Centers for Environmental Information (2022), ETOPO 2022 15 Arc-Second Global Relief Model, 60s surface subset",
+      "source": "https://doi.org/10.25921/fd45-gt74",
+      "source_terms": "NOAA public data, cite source",
+      "changes": "94–142 E, 12 S–7 N. North up. Downsampled, colorized and shaded, includes neighboring countries. Not a height map."
+    },
+    {
+      "id": "indonesia",
+      "name": "Kepulauan Indonesia siluet transparan islands",
+      "tags": [
+        "indonesia",
+        "kepulauan",
+        "indonesia",
+        "siluet",
+        "transparan",
+        "islands"
+      ],
+      "category": "geography",
+      "path": "geography/indonesia.png",
+      "format": "png",
+      "bytes": 18440,
+      "sha256": "9ac1147b34edc08117e364073bbcbfb37c5bb140b0f5b36348a586f56805f038",
+      "credit": "Natural Earth",
+      "source": "https://naturalearth.s3.amazonaws.com/10m_cultural/ne_10m_admin_0_countries.zip",
+      "source_terms": "Public domain (Natural Earth)",
+      "changes": "IDN polygon, 94–142 E, 12 S–7 N. North up."
+    },
+    {
+      "id": "earth-cutaway",
+      "name": "Penampang Bumi lapisan inti mantel kerak cross section",
+      "tags": [
+        "earth-cutaway",
+        "penampang",
+        "bumi",
+        "lapisan",
+        "inti",
+        "mantel",
+        "kerak",
+        "cross",
+        "section"
+      ],
+      "category": "geology",
+      "path": "geology/earth-cutaway.glb",
+      "format": "glb",
+      "bytes": 184832,
+      "sha256": "434a491f76ea0e0d89cd92d5e367f2e146f4f3968609217dae1272dc933f63a2",
+      "credit": "Natural Earth",
+      "source": "https://naturalearth.s3.amazonaws.com/50m_raster/NE2_50M_SR_W.zip",
+      "source_terms": "Public domain (Natural Earth)",
+      "changes": "Natural Earth II shaded relief, resized. Cartographic colors. Crust exaggerated. View from (+X, 0, +Z). Mapped to Jeda geometry, radius 1, Y up."
+    },
+    {
+      "id": "earth_clouds",
+      "name": "Awan Bumi mask clouds",
+      "tags": [
+        "earth_clouds",
+        "awan",
+        "bumi",
+        "mask",
+        "clouds"
+      ],
+      "category": "textures",
+      "path": "textures/earth_clouds.jpg",
+      "format": "jpg",
+      "bytes": 177253,
+      "sha256": "d2be4f092d67a403b2b8515dead29839991405ac92e8e0c85b5bad5c59ae246b",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative."
+    },
+    {
+      "id": "stars_milky_way",
+      "name": "Bima Sakti bintang langit galaxy",
+      "tags": [
+        "stars_milky_way",
+        "bima",
+        "sakti",
+        "bintang",
+        "langit",
+        "galaxy"
+      ],
+      "category": "textures",
+      "path": "textures/stars_milky_way.jpg",
+      "format": "jpg",
+      "bytes": 29067,
+      "sha256": "93c01b436eab7f763a6b81c95937c5940fc9fc4763069347c916efe1bd0af815",
+      "credit": "Solar System Scope",
+      "source": "https://www.solarsystemscope.com/textures/",
+      "source_terms": "CC BY 4.0 https://creativecommons.org/licenses/by/4.0/",
+      "changes": "Resized to 1024 px and re-encoded. Illustrative."
+    }
+  ]
+}

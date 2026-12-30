@@ -2,8 +2,21 @@
 <aside><a href="./" class="brand"><img src="logo-mark.png" alt="">Jeda Assets</a><nav id="cats" aria-label="Kategori"></nav><a class="source" href="https://github.com/ikinbakar/jeda-asset-library" target="_blank" rel="noopener"><i data-i="GitBranch"></i>Repositori aset</a></aside>
 <main><header><a href="./" class="brand"><img src="logo-mark.png" alt="">Jeda Assets</a>
 <label class="search"><i data-i="Search"></i><input type="search" placeholder="Cari nama aset atau kategori…" aria-label="Cari aset" id="query"><kbd>/</kbd></label><a href="https://studio.jedamotion.tech/" class="btn studio"><i data-i="Clapperboard"></i>Buka Studio</a></header>
-<div class="content"><div class="title"><h1>Pustaka aset</h1><span id="count" aria-live="polite"></span></div>
+<div class="content"><div class="title"><h1>Pustaka aset</h1><span id="count" aria-live="polite"></span><button id="addCode" class="btn blue" disabled>＋ Tambah dari kode</button></div>
 <div id="mobilecats"></div><div class="filters"><div id="environments"></div><label class="sort"><i data-i="ArrowDownWideNarrow"></i><select id="sort" aria-label="Urutkan aset"><option value="default">Pilihan Jeda</option><option value="az">Nama A–Z</option><option value="size">Terkecil</option></select><i data-i="ChevronDown"></i></label></div>
 <div id="grid">Memuat aset…</div></div></main>
+<dialog id="maker" aria-labelledby="makerTitle">
+<div class="top"><h2 id="makerTitle">Tambah dari kode</h2><button class="icon" id="exitMaker" aria-label="Tutup"><i data-i="X"></i></button></div>
+<p class="localnote">Aset disimpan di browser ini. Unduh kode untuk mencadangkan atau memindahkannya.</p>
+<div class="fields"><label>Nama aset<input id="assetName" placeholder="Misalnya Meja bundar" maxlength="60"></label>
+<label>Kategori<select id="modelCategory"></select></label><label>Lokasi<select id="modelEnv"><option value="both">Keduanya</option><option value="indoor">Indoor</option><option value="outdoor">Outdoor</option></select></label></div>
+<div class="panes"><div>
+<div class="row"><strong>Three.js</strong><button id="example" class="link">Coba contoh</button><label class="link" tabindex="0" role="button" id="loadLabel">Buka file<input hidden type="file" id="loadCode" accept=".js,.txt,.mjs"></label></div>
+<textarea id="script" spellcheck="false" autocapitalize="off" autocomplete="off" aria-label="Kode Three.js" maxlength="60000" placeholder="Tempel kode di sini.&#10;&#10;const mesh = new THREE.Mesh(&#10;  new THREE.BoxGeometry(),&#10;  new THREE.MeshStandardMaterial()&#10;)&#10;return mesh"></textarea>
+<div class="row"><button id="getSource" class="link">Unduh kode JS</button><button id="runModel" class="btn blue"><i data-i="Play"></i>Jalankan</button></div>
+</div><div><div class="row"><strong>Pratinjau 3D</strong><a id="getGlb" hidden class="link" download>Unduh GLB</a></div><div class="stage" id="modelStage"></div><div id="makerStatus" role="status"></div></div></div>
+<details><summary>Format kode dan batas model</summary>THREE dan scene sudah tersedia. Gunakan return mesh, return group, scene.add(mesh), atau fungsi createModel(THREE). Mendukung geometri statis dan material warna polos. Tanpa DOM, jaringan, tekstur, rig, atau animasi. Maksimal 400 bagian dan 80.000 segitiga. File JS berisi cuplikan kode untuk editor ini.</details>
+<div class="row"><button id="removeModel" class="link" hidden>Hapus aset</button><button class="btn blue" id="saveModel" disabled>Simpan aset</button></div>
+</dialog>
 <dialog id="detail"></dialog><dialog id="codes"></dialog><div role="status" id="toast"></div>
 <script type="module" src="app.js"></script></body></html>

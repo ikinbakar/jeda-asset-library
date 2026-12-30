@@ -6,7 +6,7 @@ const output='dist'
 const catalog=JSON.parse(await readFile('catalog.json','utf8'))
 const validCategories=new Set(['characters','vehicles','buildings','props','nature','astronomy','geology','geography','materials','textures'])
 const ids=new Set(), paths=new Set()
-const files=['index.html','ui.css','icons.js','app.js','viewer.js','logo-mark.png','jakarta.woff2','three-license.txt','icons-license.txt','font-license.txt','_headers']
+const files=['maker/worker.js','maker/editor.js','maker/three-core.txt','maker/emscripten-module.wasm','maker/LICENSE.txt','index.html','ui.css','icons.js','app.js','viewer.js','logo-mark.png','jakarta.woff2','three-license.txt','icons-license.txt','font-license.txt','_headers']
 let previews=0
 for(const a of catalog.assets){
  const check=(ok,field)=>{if(!ok)throw new Error('Invalid '+field+' for '+a.id)}

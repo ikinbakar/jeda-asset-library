@@ -110,3 +110,30 @@ Katalog mencantumkan 14 nama klip dan ekspresi Angry, Surprised, Sad. Rig ini be
 | Reaksi gembira | Cheer |
 
 Gunakan AnimationMixer dengan akar gltf.scene dan panggil update(0) sebelum frame pertama. Untuk pose diam berulang gunakan LoopRepeat. Kursi dan benda perlu ditempatkan terpisah. Gerakan tangan tidak otomatis mengikuti objek dan model belum memiliki lip sync.
+
+## Tambah dari kode
+
+Tempel JavaScript atau buka berkas JS. Pilih **Jalankan**, periksa model dengan menggeser kamera, lalu simpan ke **Aset saya**. Kode dan model tersimpan di IndexedDB pada browser dan domain ini. Unduh JS sebagai cadangan yang bisa diedit dan GLB untuk dipakai di aplikasi lain. Menghapus data situs juga menghapus koleksi lokal. Aset lokal tidak diunggah ke GitHub.
+
+Editor menyediakan THREE dan scene. Contoh sederhana berikut membuat pot bulat.
+
+```js
+const pot = new THREE.Mesh(
+  new THREE.CylinderGeometry(0.4, 0.28, 0.5, 32),
+  new THREE.MeshStandardMaterial({ color: 0xbb6146 })
+)
+pot.position.y = 0.25
+scene.add(pot)
+```
+
+Bisa juga memakai return untuk mengembalikan Mesh atau Group. Gunakan geometri segitiga statis dengan warna material. Tekstur, rig, dan animasi belum didukung. Kode model berjalan di QuickJS dalam Worker tanpa DOM dan akses jaringan. Batas model 80.000 segitiga dan 400 bagian.
+
+### Memperbarui bundel editor
+
+Build situs biasa memakai berkas yang sudah disertakan. Jika mengubah maker/worker-source.js atau versi dependensi, jalankan dari akar repo dan sertakan hasil bundel dalam commit.
+
+```sh
+npm install --no-save three@0.188.0 esbuild@0.28.2 quickjs-emscripten-core@0.32.0 @jitl/quickjs-wasmfile-release-sync@0.32.0
+node tools/bundle-maker.mjs
+node tools/build.mjs
+```

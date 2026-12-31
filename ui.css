@@ -26,3 +26,4 @@ dialog{border:1px solid #343e52;background:#101521;color:white;border-radius:20p
 @media(max-width:650px){#libraryFilters{display:grid;grid-template-columns:1fr 1fr;gap:6px}#libraryFilters select{width:100%;font-size:12px;padding:9px 6px}#group{grid-column:span 2}#pages .btn{font-size:12px;padding:0 10px}}
 article .name{white-space:normal;line-height:1.25;height:2.5em;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow-wrap:anywhere}
 article:has([data-mint]) .art img{width:100%;height:100%;background:#e1e4e9}
+.title .audioLink{margin-left:auto;text-decoration:none;color:#82dfd4}.title #addCode{margin-left:0}

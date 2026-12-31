@@ -153,3 +153,14 @@ curl -fL https://raw.githubusercontent.com/mintdotgg/free-3d-models/main/catalog
 python3 tools/mint.py /tmp/mint-catalog.json
 node tools/build.mjs
 ```
+
+## Pustaka audio
+
+Buka [Efek suara](https://assets.jedamotion.tech/audio.html#sfx) atau [Musik](https://assets.jedamotion.tech/audio.html#music). Cari berdasarkan nama atau kategori, putar satu audio, salin URL, atau unduh. Pemutaran dan unduhan memerlukan akses ke raw.githubusercontent.com.
+
+- [Open Game SFX Index](https://github.com/Mcamento8/open-game-sfx-index) menyediakan 1.449 efek unik setelah deduplikasi SHA-256. Sumber asli tiap paket tersedia di kartu.
+- [DURU-AI](https://github.com/uncle-sheepsky/duru-ai-cc0-bgm) menyediakan 39 musik yang ditandai original. Aransemen dikecualikan. Empat trek dengan bagian hening diberi tanda. Kategori suasana merupakan kurasi Jeda.
+
+Kedua sumber menyatakan CC0. Katalog terpisah dari model 3D. Untuk integrasi, ambil /audio.json lalu gunakan roots[kind] + item.path untuk URL dan sources[item.pack] untuk kredit. Nilai kind adalah sfx atau music. Simpan pasangan kind dan id. Berkas audio tetap di repo sumber pada revisi terkunci.
+
+Jalankan python3 tools/audio.py dari akar repo untuk membuat ulang metadata, kemudian node tools/build.mjs untuk memvalidasi dan membangun situs. Tinjau lisensi dan isi sebelum memperbarui revisi.

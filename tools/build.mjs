@@ -6,7 +6,7 @@ const output='dist'
 const catalog=JSON.parse(await readFile('catalog.json','utf8'))
 const validCategories=new Set(['characters','vehicles','buildings','props','nature','astronomy','geology','geography','materials','textures'])
 const ids=new Set(), paths=new Set()
-const files=['mint.json','mint.js','maker/worker.js','maker/editor.js','maker/three-core.txt','maker/emscripten-module.wasm','maker/LICENSE.txt','index.html','ui.css','icons.js','app.js','viewer.js','logo-mark.png','jakarta.woff2','three-license.txt','icons-license.txt','font-license.txt','_headers']
+const files=['audio.html','audio.css','audio.js','audio.json','mint.json','mint.js','maker/worker.js','maker/editor.js','maker/three-core.txt','maker/emscripten-module.wasm','maker/LICENSE.txt','index.html','ui.css','icons.js','app.js','viewer.js','logo-mark.png','jakarta.woff2','three-license.txt','icons-license.txt','font-license.txt','_headers']
 let previews=0
 for(const a of catalog.assets){
  const check=(ok,field)=>{if(!ok)throw new Error('Invalid '+field+' for '+a.id)}
@@ -54,3 +54,13 @@ for(const [slug,key,bytes,triangles,group,style,category,env] of models){
  ids.add(id);keys.add(key)
 }
 console.log('Mint: '+models.length+' entries, '+ids.size+' total.')
+const audio=JSON.parse(await readFile('audio.json','utf8'))
+for(const [kind,count] of [['sfx',1449],['music',39]]){
+ const root=audio.roots[kind]
+ if(audio.license!=='CC0-1.0'||audio[kind].length!==count||!/^https:\/\/raw\.githubusercontent\.com\/(Mcamento8\/open-game-sfx-index|uncle-sheepsky\/duru-ai-cc0-bgm)\/[a-f0-9]{40}\/$/.test(root)) throw Error('Invalid catalog '+kind)
+ for(const x of audio[kind]){
+  if(!x.id||ids.has(x.id)||!new URL(x.path,root).href.startsWith(root)||!/^https:\/\//.test(audio.sources[x.pack])||!(x.bytes>0&&x.seconds>0)) throw Error('Invalid audio '+x.id)
+  ids.add(x.id)
+ }
+ console.log(kind,count)
+}

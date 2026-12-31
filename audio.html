@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="id">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SFX &amp; Musik · Jeda Assets</title>
+<link rel="icon" href="logo-mark.png"><link rel="stylesheet" href="audio.css">
+<header><nav><a href="./"><img src="logo-mark.png" width="32" height="32" alt=""> Jeda Assets</a><a href="./">← Galeri 3D</a></nav></header>
+<main>
+<h1>Pustaka audio</h1>
+<p>Dengarkan, unduh, atau salin tautan untuk proyekmu. Semua audio berlisensi <a href="https://creativecommons.org/publicdomain/zero/1.0/" target="_blank" rel="noopener">CC0 ↗</a></p>
+<div class="tabs"><a href="#sfx" id="sfx">Efek suara <small></small></a><a href="#music" id="music">Musik <small></small></a></div>
+<section><input id="q" type="search" aria-label="Cari audio"><select id="group" aria-label="Kategori"></select><select id="sort" aria-label="Urutan"><option value="">Pilihan</option><option value="1">Terpendek</option><option value="-1">Terpanjang</option></select></section>
+<p id="count" role="status">Memuat katalog…</p>
+<div id="list"></div>
+<footer><button id="prev">← Kembali</button><span id="page"></span><button id="next">Lanjut →</button></footer>
+</main>
+<aside hidden><div><strong id="track"></strong><audio controls preload="none"></audio><button id="close" aria-label="Tutup pemutar">✕</button></div></aside>
+<div id="msg" role="status" hidden></div>
+<script type="module" src="audio.js"></script>
+</html>

@@ -164,3 +164,9 @@ Buka [Efek suara](https://assets.jedamotion.tech/audio.html#sfx) atau [Musik](ht
 Kedua sumber menyatakan CC0. Katalog terpisah dari model 3D. Untuk integrasi, ambil /audio.json lalu gunakan roots[kind] + item.path untuk URL dan sources[item.pack] untuk kredit. Nilai kind adalah sfx atau music. Simpan pasangan kind dan id. Berkas audio tetap di repo sumber pada revisi terkunci.
 
 Jalankan python3 tools/audio.py dari akar repo untuk membuat ulang metadata, kemudian node tools/build.mjs untuk memvalidasi dan membangun situs. Tinjau lisensi dan isi sebelum memperbarui revisi.
+
+### Suara adegan
+
+Tab awal [Adegan](https://assets.jedamotion.tech/audio.html#sfx) memuat 30 efek dan suasana CC0 dari [Terrarium](https://github.com/BrenoBertucci/Terrarium/blob/main/assets/audio/CREDITS.md), [overlay-motion](https://github.com/ricardo/overlay-motion/blob/main/docs/sfx-library.md) serta [QuietField dan Blanket](https://github.com/Gary06868/QuietField/blob/main/docs/audio-library.md). Ambil /scene-sfx.json untuk memperoleh URL langsung (url), sumber asli (source), durasi dalam detik dan SHA-256. Berkas ini dikurasi terpisah dari hasil tools/audio.py.
+
+Tab ini juga menampilkan 187 suara dari paket impact-sounds, rpg-audio dan oga-footsteps milik katalog lama. Untuk semua 1.479 SFX, gabungkan scene-sfx.json dengan bagian sfx dari audio.json atau buka tab [Semua SFX](https://assets.jedamotion.tech/audio.html#all). Paket retro tetap tersedia di sana.

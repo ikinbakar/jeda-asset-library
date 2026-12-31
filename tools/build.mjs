@@ -6,7 +6,7 @@ const output='dist'
 const catalog=JSON.parse(await readFile('catalog.json','utf8'))
 const validCategories=new Set(['characters','vehicles','buildings','props','nature','astronomy','geology','geography','materials','textures'])
 const ids=new Set(), paths=new Set()
-const files=['audio.html','audio.css','audio.js','audio.json','mint.json','mint.js','maker/worker.js','maker/editor.js','maker/three-core.txt','maker/emscripten-module.wasm','maker/LICENSE.txt','index.html','ui.css','icons.js','app.js','viewer.js','logo-mark.png','jakarta.woff2','three-license.txt','icons-license.txt','font-license.txt','_headers']
+const files=['scene-sfx.json','audio.html','audio.css','audio.js','audio.json','mint.json','mint.js','maker/worker.js','maker/editor.js','maker/three-core.txt','maker/emscripten-module.wasm','maker/LICENSE.txt','index.html','ui.css','icons.js','app.js','viewer.js','logo-mark.png','jakarta.woff2','three-license.txt','icons-license.txt','font-license.txt','_headers']
 let previews=0
 for(const a of catalog.assets){
  const check=(ok,field)=>{if(!ok)throw new Error('Invalid '+field+' for '+a.id)}
@@ -64,3 +64,13 @@ for(const [kind,count] of [['sfx',1449],['music',39]]){
  }
  console.log(kind,count)
 }
+const scene=JSON.parse(await readFile('scene-sfx.json','utf8'))
+if(scene.length!==30)throw Error('Incomplete scene SFX')
+for(const x of scene){
+ const url=new URL(x.url)
+ if(!/^https:\/\/raw\.githubusercontent\.com\/(BrenoBertucci\/Terrarium|ricardo\/overlay-motion|Gary06868\/QuietField|rafaelmardojai\/blanket)\/[a-f0-9]{40}\/.+\.(wav|mp3|ogg)$/.test(url.href)
+  ||x.license!=='CC0-1.0'||!x.name||!x.group||new URL(x.source).protocol!=='https:'||ids.has(x.id)
+  ||x.id!=='fx-'+x.sha256.slice(0,16)||!(x.seconds>0&&x.bytes>0))throw Error('Invalid scene audio '+x.id)
+ ids.add(x.id)
+}
+console.log('Scene SFX:',scene.length)

@@ -1,7 +1,7 @@
 const $=s=>document.querySelector(s), player=$('audio'), q=$('#q'), group=$('#group'), sort=$('#sort')
 let data,kind,page,active,timer
 const size=16,fmt=n=>n.toLocaleString('id-ID')
-const aliases={pintu:'door',kayu:'wood',kaca:'glass',koin:'coin',buku:'book',buka:'open',tutup:'close',klik:'click',kain:'cloth',karpet:'carpet',ledakan:'explosion',logam:'metal',lompat:'jump',pedang:'sword',air:'water',tembak:'shot',lari:'run',tenang:'santai',uang:'coin'}
+const aliases={hujan:'rain',sungai:'stream',burung:'bird',pantai:'waves',sepatu:'footstep',pintu:'door',kayu:'wood',kaca:'glass',koin:'coin',buku:'book',buka:'open',tutup:'close',klik:'click',kain:'cloth',karpet:'carpet',ledakan:'explosion',logam:'metal',lompat:'jump',pedang:'sword',air:'water',tembak:'shot',lari:'run',tenang:'santai',uang:'coin'}
 function notice(text){
  clearTimeout(timer)
  $('#msg').textContent=text
@@ -44,7 +44,7 @@ async function save(btn,item,url){
   if(blob.size!==item.bytes)throw Error()
   const a=document.createElement('a')
   a.href=URL.createObjectURL(blob)
-  a.download=decodeURIComponent(item.path.split('/').pop())
+  a.download=decodeURIComponent(item.url.split('/').pop())
   a.click()
   setTimeout(()=>URL.revokeObjectURL(a.href),60000)
  }catch{notice('Unduhan gagal. Coba tautan sumber.')}
@@ -54,7 +54,7 @@ function duration(t){
  return t<60?fmt(+t.toFixed(3))+' dtk':Math.floor(t/60)+':'+String(Math.floor(t%60)).padStart(2,'0')
 }
 function row(x){
- const url=data.roots[kind]+x.path
+ const url=x.url
  const el=(tag,text)=>{const e=document.createElement(tag);e.textContent=text;return e}
  const r=document.createElement('article'), info=document.createElement('div')
  const start=el('button','▶︎'),copy=el('button','Salin URL'),download=el('button','Unduh')
@@ -67,10 +67,10 @@ function row(x){
  }
  download.onclick=()=>save(download,x,url)
  const credit=el('a','Sumber ↗')
- credit.href=data.sources[x.pack]
+ credit.href=x.source||data.sources[x.pack]
  credit.target='_blank'
  credit.rel='noopener'
- const meta=el('small',[x.group,duration(x.seconds),x.path.split('.').pop().toUpperCase(),x.pause?'Ada jeda':''].filter(Boolean).join(' · ')+' · ')
+ const meta=el('small',[x.group,duration(x.seconds),x.url.split('.').pop().toUpperCase(),x.pause?'Ada jeda':''].filter(Boolean).join(' · ')+' · ')
  meta.append(credit)
  info.append(el('b',x.name),meta)
  r.append(start,info,copy,download)
@@ -93,20 +93,25 @@ function render(){
 }
 function init(){
  stop()
- kind=location.hash==='#music'?'music':'sfx'
+ kind=location.hash==='#music'?'music':location.hash==='#all'?'sfx':'scene'
  document.body.classList.toggle('music',kind==='music')
- for(const k of ['music','sfx']){
-  $('#'+k+' small').textContent=fmt(data[k].length)
-  $('#'+k).setAttribute('aria-current',String(k===kind))
+ for(const k of ['music','sfx','scene']){
+  $('#tab-'+k+' small').textContent=fmt(data[k].length)
+  $('#tab-'+k).setAttribute('aria-current',String(k===kind))
  }
- q.placeholder=kind==='music'?'Cari musik, misalnya lofi atau narasi':'Cari efek suara, misalnya langkah kaki atau pintu'
+ q.placeholder=kind==='music'?'Cari musik, misalnya lofi atau narasi':'Cari efek suara, misalnya hujan atau pintu'
  q.value=sort.value=''
  group.replaceChildren(new Option('Semua kategori',''),...[...new Set(data[kind].map(x=>x.group))].sort().map(g=>new Option(g,g)))
  page=0
  render()
 }
 try{
- data=await (await fetch('audio.json')).json()
+ const [catalog,extra]=await Promise.all(['audio.json','scene-sfx.json'].map(async path=>(await fetch(path)).json()))
+ data=catalog
+ for(const k of ['sfx','music'])for(const x of data[k])x.url=data.roots[k]+x.path
+ const everyday=data.sfx.filter(x=>['impact-sounds','rpg-audio','oga-footsteps'].includes(x.pack))
+ data.scene=[...extra,...everyday]
+ data.sfx=[...extra,...data.sfx]
  init()
  window.onhashchange=init
  player.onplay=player.onpause=player.onended=mark

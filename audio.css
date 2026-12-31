@@ -41,3 +41,9 @@ audio{width:60%;height:44px}
  article button:not(.play){flex:1;height:40px;font-size:13px}
  audio{order:3;width:100%}
 }
+@media(max-width:500px){
+ .tabs{gap:0;justify-content:space-between}
+ .tabs a{padding:12px 2px;font-size:13px}
+ .tabs small{padding:3px 5px;margin-left:1px}
+}
+@media(max-width:345px){.tabs small{display:block;text-align:center;margin:4px auto 0}}
